@@ -44,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/vtu26428-varshitha/Applied-Programming-Skills/tree/master/0012-integer-to-roman) |
 | [0049-group-anagrams](https://github.com/vtu26428-varshitha/Applied-Programming-Skills/tree/master/0049-group-anagrams) |
 | [0142-linked-list-cycle-ii](https://github.com/vtu26428-varshitha/Applied-Programming-Skills/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/vtu26428-varshitha/Applied-Programming-Skills/tree/master/0160-intersection-of-two-linked-lists) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/vtu26428-varshitha/Applied-Programming-Skills/tree/master/0012-integer-to-roman) |
 | [0062-unique-paths](https://github.com/vtu26428-varshitha/Applied-Programming-Skills/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/vtu26428-varshitha/Applied-Programming-Skills/tree/master/0070-climbing-stairs) |
 | [0202-happy-number](https://github.com/vtu26428-varshitha/Applied-Programming-Skills/tree/master/0202-happy-number) |
@@ -117,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0012-integer-to-roman](https://github.com/vtu26428-varshitha/Applied-Programming-Skills/tree/master/0012-integer-to-roman) |
 | [0020-valid-parentheses](https://github.com/vtu26428-varshitha/Applied-Programming-Skills/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/vtu26428-varshitha/Applied-Programming-Skills/tree/master/0049-group-anagrams) |
 | [0257-binary-tree-paths](https://github.com/vtu26428-varshitha/Applied-Programming-Skills/tree/master/0257-binary-tree-paths) |
